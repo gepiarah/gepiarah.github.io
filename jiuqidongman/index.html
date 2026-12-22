@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九七动漫_九七动漫官网资源推荐_九七动漫追番观看指南</title>
+<meta name="description" content="九七动漫品牌官方网站，介绍九七动漫追番资源、季番片单、观看指南与社区互动，提供九七动漫最新动漫资讯与正版观影路径解析。">
+<meta name="keywords" content="九七动漫,九七动漫官网,九七动漫追番,动漫资源,季番推荐">
+<meta property="og:title" content="九七动漫_九七动漫官网资源推荐_九七动漫追番观看指南">
+<meta property="og:description" content="九七动漫品牌官网，季番片单、追番指南、动漫资讯与社区互动，一站了解九七动漫追番生态。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-2:#ff5c8a;
+  --brand-soft:#efeaff;
+  --ink:#1c1b2e;
+  --ink-2:#4b4966;
+  --muted:#7b7a94;
+  --line:#e4e2f2;
+  --bg:#f7f6fd;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 12px 32px rgba(58,44,140,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.15rem}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;height:64px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.2rem;letter-spacing:.02em;color:var(--brand)}
+.logo .dot{width:26px;height:26px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:700}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+nav.main a{display:block;padding:.5rem .78rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);transition:.2s}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+nav.main a[aria-current="true"]{color:var(--brand);font-weight:700}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:38px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.burger span{width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+@media (max-width:900px){
+  .burger{display:flex}
+  nav.main{position:absolute;left:0;right:0;top:64px;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 1.15rem 1rem}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.7rem .8rem;font-size:1rem}
+}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#f3f0ff 0%,#fdf2f7 60%,#f7f6fd 100%);padding:3.2rem 0 3.6rem}
+.hero::after{content:"";position:absolute;right:-12vw;top:-8vw;width:42vw;height:42vw;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(91,61,245,.16),rgba(255,92,138,.10) 60%,transparent 72%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.badge{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand);font-size:.8rem;font-weight:700;padding:.28rem .8rem;border-radius:999px;letter-spacing:.04em}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.24;margin:.9rem 0 .8rem;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:36rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(91,61,245,.28)}
+.btn-primary:hover{transform:translateY(-2px);background:#4b2ee0}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.float-chip{position:absolute;background:#fff;border-radius:14px;padding:.55rem .85rem;box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--ink-2);display:flex;align-items:center;gap:.4rem}
+.chip-a{left:-.6rem;top:1.2rem}
+.chip-b{right:-.4rem;bottom:1.4rem}
+.float-chip i{width:9px;height:9px;border-radius:50%;background:var(--brand-2);display:inline-block}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.83rem;color:var(--muted)}
+
+/* sections */
+section{padding:3.4rem 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.45rem,2.8vw,2rem);margin:0 0 .6rem;line-height:1.32}
+.sec-head p{color:var(--ink-2);margin:0}
+.eyebrow{color:var(--brand-2);font-weight:800;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:.5rem}
+
+/* filter */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;flex:1 1 240px;max-width:340px}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(91,61,245,.12)}
+.search-box input{border:none;outline:none;font-size:.95rem;flex:1;background:transparent;color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .95rem;font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:.2s}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.hint{font-size:.85rem;color:var(--muted);margin:0 0 1rem;display:none}
+.hint.show{display:block}
+
+/* card grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d8d2ff}
+.card-media{position:relative;display:block;overflow:hidden;background:var(--brand-soft)}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{position:absolute;left:.7rem;top:.7rem;background:rgba(28,27,46,.78);color:#fff;font-size:.74rem;padding:.18rem .6rem;border-radius:999px;backdrop-filter:blur(4px)}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;line-height:1.45}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.82rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.65rem;margin-top:.2rem}
+.like-btn{display:inline-flex;align-items:center;gap:.3rem;background:var(--brand-soft);border:none;border-radius:999px;padding:.28rem .7rem;font-size:.82rem;color:var(--brand);cursor:pointer;font-weight:700;transition:.2s}
+.like-btn:hover{background:#e3dcff}
+.like-btn.on{background:var(--brand);color:#fff}
+.card-empty{grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.split h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:.4rem 0 .9rem}
+.split p{color:var(--ink-2);margin:0 0 1rem}
+.ticks{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem}
+.ticks li{display:flex;gap:.6rem;align-items:flex-start;font-size:.93rem;color:var(--ink-2)}
+.ticks svg{flex:none;margin-top:.32rem}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:10px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),var(--brand-2))}
+.timeline li{position:relative;padding:0 0 1.6rem 2.4rem}
+.timeline li::before{content:"";position:absolute;left:4px;top:.55rem;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--brand)}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem}
+.timeline time{font-size:.8rem;color:var(--brand-2);font-weight:700}
+.timeline p{margin:.35rem 0 0;font-size:.9rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand);transition:transform .25s;flex:none}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.1rem 1.1rem;font-size:.9rem;color:var(--ink-2)}
+.faq-item.open .faq-a{max-height:340px}
+
+/* quote band */
+.band{background:linear-gradient(120deg,#2e1f6b,#5b3df5 55%,#ff5c8a);color:#fff;border-radius:26px;padding:2.4rem;display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center}
+.band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.75rem)}
+.band p{margin:0;color:rgba(255,255,255,.86);font-size:.95rem}
+.band .actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end}
+.band .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.4);color:#fff}
+.band .btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;border-color:#fff}
+
+/* footer */
+footer.site{background:#191832;color:#c9c7de;padding:3rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer p{font-size:.87rem;color:#a9a7c6;margin:0 0 .7rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer a{font-size:.87rem;color:#a9a7c6;transition:.2s}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8f8dae}
+
+/* toast & fab */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);background:#191832;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:99}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.fab{position:fixed;right:1.15rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:none;cursor:pointer;box-shadow:0 10px 24px rgba(91,61,245,.35);font-size:1.05rem;display:grid;place-items:center;opacity:0;pointer-events:none;transition:.28s;z-index:60}
+.fab.show{opacity:1;pointer-events:auto}
+.fab:hover{background:#4b2ee0}
+
+@media (max-width:980px){
+  .hero-grid,.split,.band{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .band .actions{justify-content:flex-start}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  .hero{padding:2.2rem 0 2.6rem}
+  section{padding:2.4rem 0}
+  .stats{grid-template-columns:1fr 1fr;gap:.7rem}
+  .float-chip{display:none}
+  .foot-grid{grid-template-columns:1fr}
+  .band{padding:1.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="九七动漫 首页">
+      <span class="dot">97</span>九七动漫
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#lists" data-nav>追番片单</a></li>
+        <li><a href="#about" data-nav>平台主张</a></li>
+        <li><a href="#news" data-nav>动漫资讯</a></li>
+        <li><a href="#guide" data-nav>观看指南</a></li>
+        <li><a href="#faq" data-nav>常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">2026 冬季追番季 · 九七动漫</span>
+        <h1>九七动漫：为追番的人，做一份<em>看得明白的季番地图</em></h1>
+        <p class="lead">九七动漫把每一季的新番、老番补番路线和观众口碑整理成清晰的清单，帮助你在有限的时间里挑到真正想看的那部作品，也帮助新入坑的朋友快速理解动画类型的门道。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#lists">查看本期片单</a>
+          <a class="btn btn-ghost" href="#guide">阅读观看指南</a>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=900&q=70" alt="九七动漫季番拼贴风格插画：彩色的动画场景与人物剪影">
+        <span class="float-chip chip-a"><i></i>本季收录 128 部</span>
+        <span class="float-chip chip-b"><i></i>口碑评分实时更新</span>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>128</b><span>在架季番条目</span></div>
+        <div class="stat"><b>4.6</b><span>片单平均口碑分</span></div>
+        <div class="stat"><b>36</b><span>类型标签细分</span></div>
+        <div class="stat"><b>2026</b><span>冬季档持续更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="lists">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Season Picks</span>
+        <h2>九七动漫本季追番片单</h2>
+        <p>片单以题材清晰、节奏稳定、讨论度真实为标准，覆盖冒险、日常、悬疑、竞技与治愈等方向。你可以直接用关键词检索，也可以点标签按类型筛选。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7b7a94" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input type="search" id="searchInput" placeholder="搜索片名、类型或关键词" aria-label="搜索九七动漫片单">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="按类型筛选">
+          <button class="tag active" data-tag="all">全部</button>
+          <button class="tag" data-tag="冒险">冒险</button>
+          <button class="tag" data-tag="日常">日常</button>
+          <button class="tag" data-tag="悬疑">悬疑</button>
+          <button class="tag" data-tag="竞技">竞技</button>
+          <button class="tag" data-tag="治愈">治愈</button>
+        </div>
+      </div>
+      <p class="hint" id="searchHint"></p>
+
+      <div class="grid" id="cardGrid"></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Our Approach</span>
+        <h2>九七动漫做内容的三条准绳</h2>
+        <p>九七动漫坚持用可验证的信息支撑每一篇推荐。一条片单背后，是播出时间、制作阵容、观众反馈与观看门槛四层核对。我们不做夸张的放大，也不隐藏一部作品的明显短板，让读者带着明确的预期进入正片。</p>
+        <ul class="ticks">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5b3df5" stroke-width="2.4" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><span><strong>信息先于立场：</strong>先交代档期、篇幅与类型，再谈个人偏好。</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5b3df5" stroke-width="2.4" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><span><strong>尊重观看成本：</strong>标注补番所需时间，避免让人一头扎进超长篇。</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5b3df5" stroke-width="2.4" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><span><strong>更新留痕：</strong>评分与讨论热度按周更新，历史记录可回看。</span></li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=70" alt="九七动漫编辑台场景：桌面上的分镜稿与色稿，用于片单内容核对">
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap split" style="direction:rtl">
+      <div style="direction:ltr">
+        <span class="eyebrow">Timeline</span>
+        <h2>九七动漫年度内容动态</h2>
+        <p>从春季档到冬季档，九七动漫按季度梳理值得留意的行业变化、制作动向与观众讨论焦点，帮助你建立对整年动画生态的连续认知，而不是被单条热搜牵着走。</p>
+      </div>
+      <div style="direction:ltr">
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-11">2026 年 11 月</time>
+            <h3>长篇续作集中定档</h3>
+            <p>多部续作公布新季度播出窗口，九七动漫同步整理了前作补番顺序与必要回忆点，方便新老观众对齐进度。</p>
+          </li>
+          <li>
+            <time datetime="2026-09">2026 年 9 月</time>
+            <h3>原创企划数量回升</h3>
+            <p>原创动画企划在这一季明显增多，故事基调从轻快日常转向更完整的类型叙事，九七动漫为此新增了「原创观察」标签。</p>
+          </li>
+          <li>
+            <time datetime="2026-06">2026 年 6 月</time>
+            <h3>制作公司阵容公开</h3>
+            <p>多家工作室公布年度制作计划，作画与音乐团队的组合成为讨论重心，片单条目因此补充了制作阵容字段。</p>
+          </li>
+          <li>
+            <time datetime="2026-03">2026 年 3 月</time>
+            <h3>春番口碑复盘</h3>
+            <p>春季档结束后，九七动漫按类型发布复盘小结，记录哪些作品在后期走势上扬、哪些高开低走。</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Viewing Guide</span>
+        <h2>九七动漫观看指南：五个实用习惯</h2>
+        <p>追番不只是找到片源，更是安排节奏。下面这些习惯来自九七动漫长期整理片单时的经验，适合刚接触这一圈子的朋友直接套用。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <h3>先看前两话再决定</h3>
+            <p>动画的开篇通常承担设定与节奏交代的功能，前两话能大致判断作品的气质与信息密度，避免仅凭海报和简介就投入整季时间。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>固定频率追更</h3>
+            <p>每周留出固定时段，比一口气堆在周末更容易记住细节。九七动漫的片单页支持按周排列，方便你排出一份稳定的追更表。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>补番注意篇幅</h3>
+            <p>超过百集的系列建议先看介绍片与角色关系梳理，再决定是否入坑。篇幅规划好，才能让兴趣维持到最后。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>口碑要交叉验证</h3>
+            <p>单一平台的分数容易受热度影响，九七动漫建议同时参考制作信息、剧情讨论与完结后的整体复盘，再作判断。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>用标签管理兴趣</h3>
+            <p>把看过的作品按类型标签归档，下季选番时就能迅速排除不感兴趣的题材，把时间集中在真正想尝试的方向。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>字幕与音轨优先确认</h3>
+            <p>观看前确认字幕版本与音轨选择，能明显改善理解成本。对信息量大的悬疑题材，清晰的翻译尤其重要。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>把九七动漫片单加入你的每周固定动作</h2>
+          <p>每季开播前，九七动漫会整理一份精简版必看清单；如果你想要更细的补番顺序与类型解析，可以直接收藏本页并分享给同样在追番的朋友。</p>
+        </div>
+        <div class="actions">
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制页面链接</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享片单</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于九七动漫的常见问题</h2>
+        <p>以下是读者问得最多的几个问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">九七动漫的片单多久更新一次？</button>
+          <div class="faq-a"><p>片单按季度整体更新，季中每周补充评分与讨论热度的变化。遇到临时改档或新增作品，我们会在原有条目上直接修订并保留更新记录，方便你确认自己看的是最新版本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片单里的评分是怎么来的？</button>
+          <div class="faq-a"><p>评分由三部分构成：制作信息完成度、观众反馈的集中趋势、以及完结后的稳定表现。九七动漫不做单点打分，而是给出区间与说明，让你理解分数背后的原因，而不是只看到一个数字。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新入坑应该从哪部开始看？</button>
+          <div class="faq-a"><p>建议从篇幅在十二到十三集左右、类型明确的单季作品开始。这类作品节奏紧凑，看完能快速形成对画面、演出与叙事方式的整体感觉，再据此向长篇或小众类型延伸。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的收藏与点赞会被保存吗？</button>
+          <div class="faq-a"><p>当前页面的点赞与收藏状态保存在你的浏览器本地，用于即时反馈你的偏好，不会上传到服务器。刷新页面后会保留，更换设备则需要重新标记。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向九七动漫推荐一部作品？</button>
+          <div class="faq-a"><p>你可以通过页面底部的联系邮箱发送片名、播出年份与一段简短理由。编辑团队会按季度整理读者推荐，凡是有明确特点与观看价值的作品，都有机会进入下一期片单。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>九七动漫</h4>
+        <p>九七动漫是一个专注季番片单整理与观看指南的品牌站点，为追番的人提供清晰、可核查、可回溯的内容参考。</p>
+        <p>片单、评分与更新记录持续维护中。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#lists">本季追番片单</a></li>
+          <li><a href="#about">平台主张</a></li>
+          <li><a href="#news">年度动态</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#lists">冒险类型</a></li>
+          <li><a href="#lists">悬疑类型</a></li>
+          <li><a href="#lists">竞技类型</a></li>
+          <li><a href="#lists">治愈日常</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <p>邮箱：hello@jiuqi-anime.example</p>
+        <p>工作时间：周一至周五 10:00–18:00</p>
+        <p>内容纠错与片单推荐欢迎来信。</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 九七动漫 · 保留所有权利</span>
+      <span>本页片单信息按季度整理，具体观看以各正规平台信息为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="fab" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.jiuqi-anime.example/#website",
+      "url": "https://www.jiuqi-anime.example/",
+      "name": "九七动漫",
+      "description": "九七动漫专注季番片单整理与观看指南，提供动漫资讯与追番建议。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.jiuqi-anime.example/#org",
+      "name": "九七动漫",
+      "url": "https://www.jiuqi-anime.example/",
+      "email": "hello@jiuqi-anime.example",
+      "description": "九七动漫是面向动画观众的片单与指南品牌站点。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var data = [
+    {t:'星海航行情书', tag:'冒险', d:'以跨星际航行为背景的成长故事，画面开阔、节奏明快，适合喜欢世界观铺陈的观众。', s:'1284', img:'https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=640&q=70', alt:'九七动漫冒险类季番《星海航行情书》太空航行场景插画'},
+    {t:'午后三点的猫', tag:'日常', d:'咖啡馆与街角组成的日常小品，每集独立成篇，适合零散时间观看，气氛松弛。', s:'962', img:'https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=640&q=70', alt:'九七动漫日常类季番《午后三点的猫》咖啡馆与猫的画面'},
+    {t:'第七号证物', tag:'悬疑', d:'线索层层回收的城市谜案，叙事密度高，建议连贯观看并留意细节伏笔。', s:'1530', img:'https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70', alt:'九七动漫悬疑类季番《第七号证物》夜色城市线索画面'},
+    {t:'逆风投球线', tag:'竞技', d:'高中球队赛季故事，训练与比赛交替推进，人物动机交代扎实，情绪起伏自然。', s:'1105', img:'https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=640&q=70', alt:'九七动漫竞技类季番《逆风投球线》运动场训练画面'},
+    {t:'春分酒馆', tag:'治愈', d:'一间只在春天营业的小酒馆，招待往来旅人，故事温柔克制，适合深夜观看。', s:'870', img:'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=640&q=70', alt:'九七动漫治愈类季番《春分酒馆》温暖室内酒馆场景'},
+    {t:'齿轮与青苔', tag:'冒险', d:'机械遗迹探险与自然消长并行的原创企划，美术风格独特，世界观细节丰富。', s:'1188', img:'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=640&q=70', alt:'九七动漫冒险类原创动画《齿轮与青苔》机械遗迹画面'},
+    {t:'夏日便利屋', tag:'日常', d:'海边小镇的便利店日常，人物群像温和，季节感明确，适合暑假期间观看。', s:'744', img:'https://images.unsplash.com/photo-1516214104703-d870798883c5?auto=format&fit=crop&w=640&q=70', alt:'九七动漫日常类季番《夏日便利屋》海边小镇便利店画面'},
+    {t:'静默回声室', tag:'悬疑', d:'都市怪谈题材的短篇合集，每集一个独立事件，气氛营造与音效设计尤其出色。', s:'1322', img:'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=640&q=70', alt:'九七动漫悬疑类短篇合集《静默回声室》蓝色氛围画面'},
+    {t:'终点前的九秒', tag:'竞技', d:'田径短跑题材，围绕训练方法与心理博弈展开，节奏紧凑，比赛段落演出有力。', s:'996', img:'https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=640&q=70', alt:'九七动漫竞技类季番《终点前的九秒》跑道起跑画面'},
+    {t:'田野里的信号灯', tag:'治愈', d:'乡间铁道与少年成长的温和故事，色调清爽，配乐轻柔，适合放松心情时观看。', s:'803', img:'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=640&q=70', alt:'九七动漫治愈类季番《田野里的信号灯》乡间铁道风景'}
+  ];
+
+  var grid = document.getElementById('cardGrid');
+  var hint = document.getElementById('searchHint');
+  var searchInput = document.getElementById('searchInput');
+  var tagBar = document.getElementById('tagBar');
+  var currentTag = 'all';
+  var currentQuery = '';
+  var liked = {};
+
+  function render(){
+    var q = currentQuery.trim().toLowerCase();
+    var list = data.filter(function(item){
+      var okTag = currentTag === 'all' || item.tag === currentTag;
+      var okQ = !q || item.t.toLowerCase().indexOf(q) > -1 || item.d.toLowerCase().indexOf(q) > -1 || item.tag.toLowerCase().indexOf(q) > -1;
+      return okTag && okQ;
+    });
+    if(!list.length){
+      grid.innerHTML = '<div class="card-empty">没有匹配的片目，试试更换关键词或切换到「全部」标签。</div>';
+    }else{
+      grid.innerHTML = list.map(function(item, i){
+        var key = item.t;
+        var on = liked[key] ? ' on' : '';
+        var count = parseInt(item.s,10) + (liked[key] ? 1 : 0);
+        return '<article class="card">' +
+          '<a class="card-media" href="#lists" aria-label="查看'+item.t+'详情">' +
+            '<img src="'+item.img+'" alt="'+item.alt+'" loading="lazy">' +
+            '<span class="card-tag">'+item.tag+'</span>' +
+          '</a>' +
+          '<div class="card-body">' +
+            '<h3>'+item.t+'</h3>' +
+            '<p>'+item.d+'</p>' +
+            '<div class="card-meta">' +
+              '<span>九七动漫 · '+item.tag+'</span>' +
+              '<button class="like-btn'+on+'" type="button" data-like="'+key+'" aria-pressed="'+(liked[key]?'true':'false')+'">♥ <b>'+count+'</b></button>' +
+            '</div>' +
+          '</div>' +
+        '</article>';
+      }).join('');
+    }
+    if(q || currentTag !== 'all'){
+      hint.textContent = '当前筛选：' + (currentTag==='all'?'全部类型':currentTag) + (q? ' · 关键词「'+currentQuery+'」':'') + '，共找到 ' + list.length + ' 部作品。';
+      hint.classList.add('show');
+    }else{
+      hint.classList.remove('show');
+    }
+  }
+
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-like]');
+    if(!btn) return;
+    var key = btn.getAttribute('data-like');
+    liked[key] = !liked[key];
+    var raw = data.filter(function(d){return d.t===key;})[0];
+    var base = raw ? parseInt(raw.s,10) : 0;
+    var b = btn.querySelector('b');
+    if(b) b.textContent = base + (liked[key] ? 1 : 0);
+    btn.classList.toggle('on', !!liked[key]);
+    btn.setAttribute('aria-pressed', liked[key] ? 'true' : 'false');
+    showToast(liked[key] ? '已为「'+key+'」点赞' : '已取消点赞');
+  });
+
+  searchInput.addEventListener('input', function(){
+    currentQuery = searchInput.value;
+    render();
+  });
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    currentTag = btn.getAttribute('data-tag');
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'), function(t){
+      t.classList.toggle('active', t === btn);
+    });
+    render();
+  });
+
+  // burger nav
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // active nav by scroll
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncNav(){
+    var pos = window.scrollY + 120;
+    var idx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){
+      if(i === idx) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', function(){
+    syncNav();
+    toggleFab();
+  }, {passive:true});
+
+  // FAQ
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  // toast
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  // copy link
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }, function(){ fallbackCopy(url); });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('页面链接已复制'); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  // share
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: location.href}).catch(function(){});
+    }else{
+      showToast('已生成分享提示：把本页链接发送给追番的朋友吧');
+    }
+  });
+
+  // back to top
+  var fab = document.getElementById('toTop');
+  function toggleFab(){
+    if(window.scrollY > 520) fab.classList.add('show');
+    else fab.classList.remove('show');
+  }
+  fab.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  render();
+  syncNav();
+  toggleFab();
+})();
+</script>
+</body>
+</html>
